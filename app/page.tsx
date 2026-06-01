@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useMemo, useState } from 'react'
-import { BarChart3, Code2, Database, Layers, Smartphone, TrendingUp } from 'lucide-react'
+import { BarChart3, BookOpen, Code2, Database, Gamepad2, Layers, Smartphone, TrendingUp } from 'lucide-react'
 
 export default function Home() {
   const [activeStack, setActiveStack] = useState('All')
@@ -81,6 +81,28 @@ export default function Home() {
       tags: ['Tableau', 'Market Data', 'Insights'],
       link: '/dashboards',
       num: '05',
+    },
+    {
+      id: 6,
+      title: 'Nexus Game Launcher',
+      summary: 'Native desktop game launcher with achievement tracking & cloud sync.',
+      details:
+        'Built with React and Tauri. Features real-time achievement pop-ups, playtime tracking, Supabase auth, Big Picture mode with native controller support, and cloud backup.',
+      icon: Gamepad2,
+      tags: ['React', 'Tauri', 'Supabase'],
+      link: '/projects/showcase',
+      num: '06',
+    },
+    {
+      id: 7,
+      title: 'ReadVerse',
+      summary: 'Multilingual book summary & manga reading app with progress tracking.',
+      details:
+        'Built with React Native, Fastify, and Prisma. Features book summaries with audio, manga/manhwa reading, library management, Google OAuth, and multilingual support.',
+      icon: BookOpen,
+      tags: ['React Native', 'Fastify', 'Prisma'],
+      link: '/projects/showcase',
+      num: '07',
     },
   ]
 
@@ -595,6 +617,9 @@ export default function Home() {
                 </Link>
                 <Link href="/projects/data-pipeline" className="btn-ghost">
                   Data Pipeline
+                </Link>
+                <Link href="/projects/showcase" className="btn-primary">
+                  App Showcase →
                 </Link>
               </div>
             </div>
