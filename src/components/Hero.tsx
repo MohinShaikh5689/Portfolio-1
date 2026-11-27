@@ -11,7 +11,7 @@ export function Hero() {
           <span className="hero__line hero__line--indent"><span>Shaikh</span></span>
         </h1>
         <p className="hero__lede">
-          I build voice agents that pick up the phone and document AI that reads{' '}
+          I build voice agents that pick up the phone and work on document AI that reads{' '}
           <strong>16,000+&nbsp;scans a month</strong>. After hours I ship my own apps for iOS and Android,
           and once put God of War III on an iPhone.
         </p>
@@ -42,7 +42,7 @@ export function Proof() {
     <section className="proof wrap" aria-label="Highlights" data-zone="base">
       <div className="proof__item">
         <span className="proof__num" ref={scans.ref}>{formatNumber(scans.value)}+</span>
-        <span className="proof__label">documents a month through the IDP pipeline I built</span>
+        <span className="proof__label">documents a month through the IDP pipeline I work on</span>
       </div>
       <div className="proof__item">
         <span className="proof__num">3</span>
